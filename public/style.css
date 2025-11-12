@@ -1,0 +1,10 @@
+body {
+    font-family: Comic Sans MS;
+    font-size: 1.2rem;
+    color: #000000;
+}
+
+.container {
+    max-width: 56rem;
+    margin-inline: auto;
+}
