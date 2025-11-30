@@ -1,22 +1,31 @@
-import express from "express"
+import express from "express" // ESM
 import nunjucks from "nunjucks"
 import morgan from "morgan"
-
-import indexRouter from "./routes/index.js" // Remeber
+import indexRouter from "./routes/index.js"
+import storyRouter from "./routes/story.js"
 
 const app = express()
 
-app.use(morgan("dev"))
-app.use(express.static("public"))
-
-
 nunjucks.configure("views", {
-    autoescape: true,
-    express: app
+  autoescape: true,
+  express: app
 })
 
+app.use(morgan("dev"))
+app.use(express.static("public"))
+app.use('/img', express.static('img'))
+app.use('/Tristan&Isolde-Img', express.static('Tristan&Isolde-Img'))
 app.use("/", indexRouter)
+app.use("/story", storyRouter)
 
-app.listen(3000, () => {
-    console.log("Server is running on http://localhost:3000")
+const notFound = (req, res, next) => {
+    res.status(404)
+    res.send("404 Not Found")
+}
+
+app.use(notFound)
+
+const PORT = process.env.PORT || 3000
+app.listen(PORT, () => {
+    console.log(`Server is running on http://localhost:${PORT}`)
 })

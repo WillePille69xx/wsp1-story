@@ -1,0 +1,117 @@
+[
+    {
+      "id": "0",
+      "title": "Prologue: The Awakening",
+      "description": "Darkness. Then, a blinding flash of gold light. You are 'Summoned'. You stand in the Great Hall of the Citadel. Above you, the sky is not a sky, but a UI—a user interface displaying resources and gems. You are Tristan (SSR) and Isolde (SSR). You are heroes designed to fight and die for 'Player-Marke'. But unlike the others... you remember. You remember rain. You remember pain. You remember each other.",
+      "image": "/Tristan&Isolde-Img/alternatePrologue.jpg",
+      "choices": [
+        {
+          "text": "Initialize Synergy Training",
+          "target_id": "1"
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "title": "The Order: Separation",
+      "description": "You are Tristan and Isolde. You have just realized you both remember the real world. Your 'Love Potion' is drunk. But Player-Marke is satisfied with your 'synergy training' and now issues his order: Separation. Tristan is to go to the Southern Border; Isolde will manage the Citadel. To be separated now is to be thrown back into total solitude, constantly watched by the Melot-AI. What do you do?",
+      "image": "/Tristan&Isolde-Img/SeperationOrder.jpg",
+      "choices": [
+        {
+          "text": "Choice A: Obey (Duty).",
+          "target_id": "A1"
+        },
+        {
+          "text": "Choice B: Sabotage (Passion).",
+          "target_id": "B1"
+        }
+      ]
+    },
+    {
+      "id": "A1",
+      "title": "Node 4: The Cold Night of Duty",
+      "description": "You are separated. 'Cycles' have passed. The longing is a corrupt data file eating you from within. Tristan discovers a 'bug' in an old 'inventory protocol' that might allow him to send a message. Meanwhile, in the Citadel, Isolde notices the Melot-AI running diagnostics on her data stream. He suspects something. Tristan (you) must now choose...",
+      "image": "/Tristan&Isolde-Img/ColdDuty-alt.jpg",
+      "choices": [
+        {
+          "text": "Choice A.1: Risk contact.",
+          "target_id": "A1A"
+        },
+        {
+          "text": "Choice A.2: Lay low.",
+          "target_id": "A1B"
+        }
+      ]
+    },
+    {
+      "id": "B1",
+      "title": "Node 5: Sabotage and Consequence",
+      "description": "You chose to sabotage. Tristan leads his troops into an ambush. Isolde causes a resource crisis. Player-Marke is furious and, just as you'd hoped, forces you back into the same 'party' to grind. You won. You are together in secret. But the Melot-AI doesn't see 'bugs.' He sees 'coordinated behavior.' He flags you as 'possible corruption.' Your (SR) ally, Brangäne, warns you: 'He *knows*. You must stop.'",
+      "image": "/Tristan&Isolde-Img/Sabotage-alt.jpg",
+      "choices": [
+        {
+          "text": "Choice B.1: Trust Brangäne ('Brangäne's Vigil').",
+          "target_id": "B1A"
+        },
+        {
+          "text": "Choice B.2: Attack the system ('Melot's Trap').",
+          "target_id": "B1B"
+        }
+      ]
+    },
+    {
+      "id": "A1A",
+      "title": "Node 7: The Glitch Message",
+      "description": "Tristan risks everything to send a single data packet: 'I remember the rain.' Isolde receives it, but so does Melot. The system flags this unauthorized communication as a severe security breach. Player-Marke sees an alert: 'Sync Error between Unit T and Unit I.' To fix the error, the Player decides to consolidate the data.",
+      "image": "/Tristan&Isolde-Img/GlitchedMessage-alt.jpg",
+      "choices": [
+        {
+          "text": "Choice: Face the inevitable.",
+          "target_id": "END_SYNTHESIS"
+        }
+      ]
+    },
+    {
+      "id": "A1B",
+      "title": "Node 8: The Silent Decay",
+      "description": "You lay low. You do not speak. Without the connection to the other, your 'morale stats' plummet. Tristan fights sluggishly; Isolde manages poorly. To Player-Marke, Isolde looks like a 'weak unit' falling out of the meta. He decides she is no longer useful as a standalone unit and looks for a way to use her resources to buff his strongest warrior, Tristan.",
+      "image": "/Tristan&Isolde-Img/SilentDecay.jpg",
+      "choices": [
+        {
+          "text": "Choice: The Player opens the menu.",
+          "target_id": "END_SYNTHESIS"
+        }
+      ]
+    },
+    {
+      "id": "B1A",
+      "title": "Node 9: Brangäne's Failure",
+      "description": "You trust Brangäne to hide your connection. She builds a firewall, but she is only an SR unit with fragmented memories. Melot is a True AI. He bypasses her shields effortlessly and reports 'Redundant Data Usage' to the Player. The Player, seeing a chance to optimize storage and power, decides to merge the two units into one.",
+      "image": "/Tristan&Isolde-Img/BränghesFail.jpg",
+      "choices": [
+        {
+          "text": "Choice: The selection screen appears.",
+          "target_id": "END_SYNTHESIS"
+        }
+      ]
+    },
+    {
+      "id": "B1B",
+      "title": "Node 10: Melot's Counterattack",
+      "description": "You try to hack Melot. It is a disaster. Melot reflects the code, causing critical damage to Isolde's avatar. She is 'glitching' heavily, her HP dropping to 1. Player-Marke sees a broken unit that cannot be repaired. Rather than discard her for nothing, he decides to use her remaining experience points to strengthen Tristan.",
+      "image": "/Tristan&Isolde-Img/MelotsCounterattack.jpg",
+      "choices": [
+        {
+          "text": "Choice: You are dragged to the room.",
+          "target_id": "END_SYNTHESIS"
+        }
+      ]
+    },
+    {
+      "id": "END_SYNTHESIS",
+      "title": "Ending: The Synthesis Room",
+      "description": "The UI opens. The background is a cold, digital void. Tristan is locked into the 'Base Character' slot. He cannot move. He can only watch. Isolde is dragged into the 'Material Character' slot. She looks at Tristan, her eyes filled with the memories of a real world—rain, sun, death. The Player moves the cursor. Click. Isolde dissolves into golden particles of light/data. She screams silently as she is torn apart. The particles flow into Tristan. A text flashes on screen: 'SUCCESS! LEVEL UP!' Tristan stands alone, his stats increased, carrying the soul of the woman he loved as raw data.",
+      "image": "/Tristan&Isolde-Img/Synthesis.jpg",
+      "choices": []
+    }
+  ]

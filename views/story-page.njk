@@ -1,0 +1,21 @@
+{% extends "layout.njk" %}
+
+{% block content %}
+<main class="container">
+    <div class="story-card" style="background-image: url('{{ page.image }}');">
+    <h1>{{ page.title }} - Page {{ page.id }}</h1>
+    <!--<img src="{{ page.img }}" alt="image for {{ page.title }}">-->
+    <p>{{ page.description }}</p>
+    </div>
+    <div class="choiceContainer">
+    <ul>
+        {% for choice in page.choices %}
+            <li><a href="/story/{{ choice.target_id }}">{{ choice.text }}</a></li>
+        {% else %}
+            <li>There are no options, RIP. Currently only one ending</li>
+            <li><a href="/story/0">>> Start Over <<</a></li>
+        {% endfor %} 
+    </ul>
+    </div>
+</main>
+{% endblock %}
